@@ -14,8 +14,8 @@
 # runs nothing.
 set -euo pipefail
 
-VERSION="${CTX_GUARD_VERSION:-0.11.0}"
-SHA256="${CTX_GUARD_SHA256:-bb11c2007e8229bb85f31fdfadc09dc61156fc91b115e9668dfc487c1086239a}"
+VERSION="${CTX_GUARD_VERSION:-0.12.0}"
+SHA256="${CTX_GUARD_SHA256:-7a1fc1b5ef1e8792ff9cc184b64b06779542245eea83ce60eeded8ced3c98724}"
 REPO="https://github.com/viktor-tapovski/ctx-guard"
 TARBALL_URL="${CTX_GUARD_TARBALL_URL:-$REPO/releases/download/v$VERSION/ctx-guard-$VERSION.tar.gz}"
 
